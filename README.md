@@ -1,5 +1,7 @@
 # Q-Revive — Post-Quantum-Ready Fast Key Recovery for Mass Reconnection in PON Networks
 
+**Live demo: https://q-revive.vercel.app** (replay mode, no backend needed)
+
 **Emulation — optical layer simulated; cryptography real.**
 
 Q-Revive is an end-to-end network and cryptography prototype demonstrating why post-quantum key exchange (`X25519 + ML-KEM-768`) amplifies **re-key storms** when thousands of home fibre modems (ONUs) reconnect simultaneously to an OLT after a power outage—and how **key resumption (`RESUME`) with one-way RS ratcheting, priority-tiered token buckets, jittered backoff, and deferred PQC refresh** resolves the storm while protecting against "harvest now, decrypt later" adversaries.
