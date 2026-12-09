@@ -1,0 +1,9 @@
+[project]
+name = "q-revive"
+version = "0.1.0"
+description = "Post-quantum-ready fast key recovery for mass reconnection in fibre broadband (PON) networks"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["."]

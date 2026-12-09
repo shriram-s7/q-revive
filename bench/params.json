@@ -1,0 +1,138 @@
+{
+  "generated_at_utc": "2026-12-09T01:57:40.293332+00:00",
+  "runs_per_op": 1000,
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu_count": 12,
+    "python_version": "3.14.0"
+  },
+  "pqc_library": {
+    "backend": "pqcrypto (PQClean C)",
+    "kem_algorithm": "MlKem768",
+    "mlkem_ek_bytes": 1184,
+    "mlkem_dk_bytes": 2400,
+    "mlkem_ct_bytes": 1088,
+    "mlkem_ss_bytes": 32,
+    "sig_algorithm": "Mldsa65",
+    "mldsa_pk_bytes": 1952,
+    "mldsa_sk_bytes": 4032,
+    "mldsa_sig_bytes": 3309
+  },
+  "timings": {
+    "mlkem768_keygen": {
+      "runs": 1000,
+      "median_us": 121.1,
+      "mean_us": 140.651,
+      "p95_us": 179.5,
+      "median_s": 0.0001211
+    },
+    "mlkem768_encaps": {
+      "runs": 1000,
+      "median_us": 151.9,
+      "mean_us": 156.002,
+      "p95_us": 227.5,
+      "median_s": 0.0001519
+    },
+    "mlkem768_decaps": {
+      "runs": 1000,
+      "median_us": 195.4,
+      "mean_us": 211.196,
+      "p95_us": 259.2,
+      "median_s": 0.0001954
+    },
+    "x25519_keygen": {
+      "runs": 1000,
+      "median_us": 62.5,
+      "mean_us": 68.998,
+      "p95_us": 72.1,
+      "median_s": 6.25e-05
+    },
+    "x25519_exchange": {
+      "runs": 1000,
+      "median_us": 94.1,
+      "mean_us": 98.144,
+      "p95_us": 124.4,
+      "median_s": 9.41e-05
+    },
+    "x25519_keygen_exchange": {
+      "runs": 1000,
+      "median_us": 163.2,
+      "mean_us": 188.978,
+      "p95_us": 178.9,
+      "median_s": 0.0001632
+    },
+    "hkdf_sha256": {
+      "runs": 1000,
+      "median_us": 12.8,
+      "mean_us": 13.653,
+      "p95_us": 13.6,
+      "median_s": 1.28e-05
+    },
+    "hmac_sha256": {
+      "runs": 1000,
+      "median_us": 6.5,
+      "mean_us": 6.569,
+      "p95_us": 6.8,
+      "median_s": 6.5e-06
+    },
+    "aes128_ctr_1kb": {
+      "runs": 1000,
+      "median_us": 16.3,
+      "mean_us": 16.645,
+      "p95_us": 17.2,
+      "median_s": 1.63e-05
+    },
+    "mldsa65_sign": {
+      "runs": 1000,
+      "median_us": 19230.7,
+      "mean_us": 20015.573,
+      "p95_us": 22455.0,
+      "median_s": 0.0192307
+    },
+    "mldsa65_verify": {
+      "runs": 1000,
+      "median_us": 406.25,
+      "mean_us": 483.287,
+      "p95_us": 501.7,
+      "median_s": 0.00040625
+    }
+  },
+  "composite_cpu_s": {
+    "full_kex_classical_onu_s": 0.0002274,
+    "full_kex_classical_olt_s": 0.0002274,
+    "full_kex_hybrid_onu_s": 0.0005438999999999999,
+    "full_kex_hybrid_olt_s": 0.0003793,
+    "resume_onu_s": 5.1399999999999996e-05,
+    "resume_olt_s": 5.1399999999999996e-05
+  },
+  "message_sizes_bytes": {
+    "full_kex_classical_psk": {
+      "init_bytes": 60,
+      "resp_bytes": 84,
+      "fin_bytes": 35,
+      "total_bytes": 179
+    },
+    "full_kex_hybrid_psk": {
+      "init_bytes": 1244,
+      "resp_bytes": 1172,
+      "fin_bytes": 35,
+      "total_bytes": 2451
+    },
+    "full_kex_hybrid_mldsa65": {
+      "init_bytes": 1244,
+      "resp_bytes": 4449,
+      "fin_bytes": 3312,
+      "total_bytes": 9005
+    },
+    "resume": {
+      "req_bytes": 31,
+      "resp_bytes": 63,
+      "ack_bytes": 47,
+      "total_bytes": 141
+    }
+  }
+}
