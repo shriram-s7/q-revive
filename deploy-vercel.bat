@@ -9,11 +9,11 @@ echo Deploying to Vercel...
 call npx vercel@latest deploy --prod --yes
 if errorlevel 1 goto fail
 echo.
-echo Done. Copy the "Production" URL above and send it to Claude.
+echo Done. Copy the "Production" URL above and keep it for your records.
 pause
 exit /b 0
 :fail
 echo.
-echo Something failed. Copy the messages above and send them to Claude.
+echo Something failed. Copy the messages above and and retry.
 pause
 exit /b 1
